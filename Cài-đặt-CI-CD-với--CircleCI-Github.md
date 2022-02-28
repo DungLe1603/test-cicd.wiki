@@ -111,7 +111,7 @@ Private key có định dạng:
             - "--:--:--:--:--:--:--:--:--:--:--"
 ```
 
-### 5. Cấp quyền truy cập từ Github
+### 5. Cấp quyền truy cập từ Github (nếu cần clone từ repo github về vps)
   * Tạo ssh key trên máy chủ vps
 
     Cách tạo tương tự trên máy cá nhân
